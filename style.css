@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(14, 102, 7);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #222;
+    text-align: center;
+}
+.container {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h5 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 30px;
+    font-weight: 500;
+}
+h5 span {
+    background-color: #0a5307;
+    padding: 2px 5px;
+}
+h1 {
+    margin: 0;
+    color: #93dd08;
+    font-size: 40px;
+    font-style: italic;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.artist {
+    margin-top: 30px;
+    font-size: 30px;
+    font-weight: 500;
+    color: #94e215;
+}
+.artist small {
+    font-size: 30px;
+    font-weight: normal;
+}
+hr {
+    margin-top: 30px;
+    border: none;
+    border-top: 3px solid #4d9c02;
+}
+.music-player {
+    width: 430px;
+    max-width: 90%;
+    margin: 10px auto 30px;
+    padding: 20px;
+    background-color: #1ec019;
+    border: 2px dashed #1ac70a;
+    border-radius: 10px;
+}
+.album {
+    width: 170px;
+    height: 170px;
+    margin: 0 auto 12px;
+    border: 4px solid #1fe418;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #0f530d;
+}
+.album img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.music-player h2 {
+    margin: 5px 0;
+    color: #2ddf1d;
+    font-size: 30px;
+}
+.artist-name {
+    margin: 3px 0 auto;
+    font-size: 30px;
+    color: #90ff11;
+}
+audio {
+    width: 100%;
+    height: 40px;
+    margin-top: 30px;
+}
+.play-text {
+    margin-top: 30px;
+    font-size: 15px;
+    color: #93f81f;
+}
+.lyrics {
+    width: 90%;
+    max-width: 500px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #52ff1e;
+}
+.lyrics-title {
+    color: #25f50a;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    font-style: italic;
+}
+.section {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #19fa05;
+    font-weight: 200;
+}
+.lyrics p {
+    margin-bottom: 30px;
+}
+
+
